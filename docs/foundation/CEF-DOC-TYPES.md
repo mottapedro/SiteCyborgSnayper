@@ -40,6 +40,7 @@ Este documento é a fonte única da verdade para prefixos de documento. Nenhum n
 4. **Status obrigatório.** Todo documento regido por esta tabela deve declarar `## Status` logo após o título (ex.: Rascunho, Aceito, Depreciado).
 5. **Cada tipo pertence a uma pasta de origem** (coluna acima), independentemente de outros documentos referenciarem ou citarem esse tipo a partir de pastas diferentes.
 6. **Documentos ACR usam vocabulário de resultado fixo** por dimensão auditada: **Conformidade** (implementação corresponde ao documento), **Lacuna** (documento não cobre o caso, ou implementação não decidiu nada que contradiga), **Desvio** (implementação contradiz uma decisão já documentada). "Desvio" nunca deve ser suavizado para "lacuna" apenas para evitar registro de não-conformidade.
+7. **Todo Desvio ou Lacuna em um ACR deve ser classificado por causa**, usando exatamente uma destas categorias: **Implementação** (código não seguiu a arquitetura já documentada), **Arquitetura** (o documento existe mas está insuficiente/ambíguo para o caso), **Governança** (o documento existe, é suficiente, mas não foi consultado no momento da decisão), **Evolução** (caso genuinamente novo, não previsto por nenhum documento). Isso é obrigatório porque a mesma palavra "gap" esconde causas raiz muito diferentes.
 
 ## Fora de escopo
 
