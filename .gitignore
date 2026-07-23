@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# graphify (local generated knowledge graph state)
+.graphify/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
