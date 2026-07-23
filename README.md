@@ -5,7 +5,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss)](https://tailwindcss.com/)
 [![License](https://img.shields.io/badge/License-Proprietary-red?style=flat-square)]()
 
-> **Plataforma cognitiva para observação, compreensão e tomada de decisão em mercados financeiros.**
+> Cyborg Snayper é capaz de transformar fatos observados em contexto operacional confiável, permitindo que sistemas tomem decisões fundamentadas por evidências em diferentes domínios de aplicação.
 
 ---
 
@@ -31,13 +31,14 @@ Este é o website institucional do **Cyborg Snayper Universal**. Diferente de um
 ```
 cyborg-snayper-website/
 ├── docs/
-│   ├── 00-foundation/       # Princípios fundacionais (FS-00x)
-│   ├── 01-research/         # Pesquisas de mercado, UX e conteúdo
-│   ├── 02-architecture/     # Diagramas e documentação arquitetural
-│   ├── 03-adr/              # Architecture Decision Records
-│   ├── 04-specifications/   # Especificações funcionais e técnicas
-│   ├── 05-ebos/             # Documentação EBOS (transversal)
-│   └── 06-roadmap/          # Roadmap do projeto
+│   ├── foundation/       # Princípios fundacionais (FS-00x, FG-00x)
+│   ├── research/         # Pesquisas e hipóteses (RP-00x)
+│   ├── architecture/     # NAR, IA, CTA, UXA, VIS, ACR — arquitetura de comunicação e experiência
+│   ├── brand/            # Identidade de marca (BD, BA, BP, BV, BI)
+│   ├── visual/           # Design System (DS-001)
+│   ├── adr/              # Architecture Decision Records
+│   ├── specifications/   # Especificações funcionais e técnicas
+│   └── roadmap/          # Roadmap do projeto
 ├── public/
 │   ├── images/         # Imagens estáticas
 │   └── fonts/          # Fontes locais
@@ -113,22 +114,36 @@ pnpm format
 3. **Feature:** Adicione em `src/features/{feature}/`
 4. Exporte pelo barrel file index.ts
 
-## EBOS — Enterprise Brand Operating System
+## Documentação
+
+A documentação completa do projeto — fundamentos, pesquisa, arquitetura, marca, design system, decisões e roadmap — está organizada por domínio em [`docs/`](docs/README.md).
+
+### EBOS — Enterprise Brand Operating System
 
 Este projeto segue o **EBOS**, um sistema operacional de marca empresarial que padroniza a criação e evolução de produtos digitais.
 
-### Documentação EBOS
+- [BD-001: Brand DNA](docs/brand/BD-001-Brand-DNA.md)
+- [BP-001: Brand Principles](docs/brand/BP-001-Brand-Principles.md)
+- [BA-001: Brand Archetypes](docs/brand/BA-001-Brand-Archetypes.md)
+- [BV-001: Brand Voice](docs/brand/BV-001-Brand-Voice.md)
+- [BI-001: Visual Identity](docs/brand/BI-001-Visual-Identity.md)
+- [DS-001: Design System](docs/visual/DS-001-Design-System.md)
 
-- [BD-001: Brand DNA](docs/ebos/BD-001-Brand-DNA.md)
-- [BP-001: Brand Principles](docs/ebos/BP-001-Brand-Principles.md)
-- [BA-001: Brand Archetypes](docs/ebos/BA-001-Brand-Archetypes.md)
-- [BV-001: Brand Voice](docs/ebos/BV-001-Brand-Voice.md)
-- [BI-001: Visual Identity](docs/ebos/BI-001-Visual-Identity.md)
-- [DS-001: Design System](docs/ebos/DS-001-Design-System.md)
+### Arquitetura Narrativa, de Informação e de Experiência
+
+- [NAR-001: Narrative Architecture](docs/architecture/NAR-001_Narrative_Architecture.md)
+- [IA-001: Information Architecture](docs/architecture/IA-001_Information_Architecture.md)
+- [CTA-001: Content Architecture](docs/architecture/CTA-001_Content_Architecture.md)
+- [UXA-001: UX Architecture](docs/architecture/UXA-001_UX_Architecture.md)
+- [VIS-001: Visual Architecture](docs/architecture/VIS-001_Visual_Architecture.md)
 
 ### ADRs (Architecture Decision Records)
 
 - [ADR-001: Inicialização do Projeto](docs/adr/ADR-001-Project-Initialization.md)
+
+### Pesquisa
+
+- [RP-001: Architectural Transformation Pipeline](docs/research/RP-001_Architectural_Transformation_Pipeline.md) — hipótese de pesquisa sobre a cadeia arquitetural deste projeto, com relatório do primeiro ciclo de validação empírica ([RP-001-CYCLE-01](docs/research/RP-001-CYCLE-01_First_Empirical_Validation_Report.md)).
 
 ## Princípios Arquiteturais
 
