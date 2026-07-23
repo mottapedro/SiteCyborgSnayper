@@ -150,6 +150,14 @@ Este documento **não deve** ser citado como padrão institucional. Ele se quali
 
 Até que essas três condições sejam satisfeitas, este documento permanece em `research/` como hipótese, não em `foundation/` como princípio.
 
+## Próximo passo: RP-002 (réplica)
+
+O critério 1 acima só pode ser satisfeito por um **RP-002 — Réplica da Architectural Transformation Pipeline em um segundo projeto real da Cyborg**. Esse documento não existe ainda porque não há, até o momento, um segundo projeto real ao qual aplicá-lo — criá-lo agora seria um esqueleto vazio, o mesmo risco de institucionalização prematura que este documento evita desde sua criação.
+
+Quando um segundo projeto existir, o RP-002 deve verificar especificamente se os dois fenômenos mais fortes deste ciclo se repetem: **Propagation Analysis** (poucos pontos de origem explicando muitos desvios) e **Semantic Drift** (implementação fiel a uma definição de arquitetura já substituída). Se ambos reaparecerem de forma independente, a hipótese ganha evidência substancialmente mais forte do que a de um único projeto; se não reaparecerem, isso também é resultado — pode indicar que são fenômenos específicos deste projeto, não da metodologia em si.
+
+Somente após o RP-002 (e as condições 2 e 3 acima) faz sentido considerar um documento prescritivo (`MS-XXX — Architectural Transformation Pipeline Standard`, ou um `FG` correspondente no CEF) — e mesmo esse prefixo (`MS`) ainda não está registrado no CEF-DOC-TYPES, o que seria o primeiro passo formal, não este documento.
+
 ## Fora de escopo
 
 - Definir a cadeia como processo obrigatório para qualquer novo projeto da Cyborg — isso seria uma decisão de Foundation/CEF, prematura enquanto a hipótese não foi testada.
