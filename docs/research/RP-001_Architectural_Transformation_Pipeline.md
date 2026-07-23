@@ -4,7 +4,7 @@
 
 Hipótese de pesquisa — não é norma, não é Foundation, não deve ser tratado como padrão do CEF. Ver seção "Condição de promoção" antes de referenciar este documento como se fosse prescritivo.
 
-**Primeiro ciclo de validação empírica concluído** (ACR-001 a ACR-005, 5 de 5 artefatos planejados). Nenhuma das três condições de promoção ao CEF foi satisfeita — este documento permanece hipótese. Nenhuma correção de código foi feita a partir dos achados; os ACRs são diagnósticos, não implementações.
+**Primeiro ciclo de validação empírica concluído** (ACR-001 a ACR-005, 5 de 5 artefatos planejados). Nenhuma das três condições de promoção ao CEF foi satisfeita — este documento permanece hipótese. Nenhuma correção de código foi feita a partir dos achados; os ACRs são diagnósticos, não implementações. Relatório consolidado do ciclo: [[RP-001-CYCLE-01_First_Empirical_Validation_Report.md]].
 
 ## Contexto
 
@@ -105,6 +105,8 @@ Implicação prática: das 5 páginas/componentes auditados, os desvios de Narra
 O ACR-003 revelou, e o ACR-005 confirmou como **padrão recorrente (2 de 5 artefatos)**, algo que não se encaixa nas quatro categorias de causa do CEF-DOC-TYPES (Implementação / Arquitetura / Governança / Evolução) da forma como as demais evidências se encaixaram: a página `/foundation` do site implementa fielmente os "pilares de marca" (Brand DNA, Brand Principles, Brand Archetypes, Brand Voice, Visual Identity, Design System) — mas esse já não é o significado de "Foundation" na arquitetura atual (`docs/foundation/` = FS-005/FG-001; os pilares de marca migraram para `docs/brand/` e `docs/visual/`). O ACR-005 encontrou o mesmo fenômeno na página `/architecture`: concebida como documentação técnica interna (ADRs, diagramas de sistema), enquanto o NAR-001 define seu propósito como visão conceitual da tecnologia para um visitante externo.
 
 Ambos os casos compartilham a mesma assinatura: **o nome da rota já existia antes de o NAR-001 definir o que aquele nome deveria significar para o visitante**, e ninguém revisitou a implementação quando a definição mudou.
+
+> Semantic Drift emerged in multiple independent artifacts and should be considered a recurring architectural phenomenon in future validation cycles.
 
 A implementação não está incorreta em relação a nenhuma arquitetura — ela é fiel a uma versão da arquitetura que deixou de existir:
 
